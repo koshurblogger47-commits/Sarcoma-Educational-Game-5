@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sarcoma Smash!</title>
+
+<link rel="stylesheet" href="FINAL CSS.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="homeScreen" class="screen">
+
+<h1 class="title">Sarcoma Smash!</h1>
+
+<div class="buttonRow">
+<button onclick="startGame()">START</button>
+<button onclick="showInstructions()">INSTRUCTIONS</button>
+</div>
+
+</div>
+
+
+<div id="instructionsScreen" class="screen hidden">
+
+<h2 class="sectionTitle">INSTRUCTIONS</h2>
+
+<div class="textBox">
+
+Use the <b>LEFT and RIGHT ARROW KEYS</b> to move the paddle.<br><br>
+
+On phones or tablets, <b>drag your finger across the screen</b> to move the paddle.<br><br>
+
+Each time you hit the ball you earn a point.<br><br>
+
+Score as many points as possible!
+
+</div>
+
+<div class="buttonRow">
+<button onclick="goHome()">RETURN HOME</button>
+</div>
+
+</div>
+
+
+<div id="gameScreen" class="hidden">
+
+<div id="score">Score: 0</div>
+
+<canvas id="gameCanvas"></canvas>
+
+</div>
+
+
+<div id="factPopup" class="popup hidden">
+
+<p id="factText"></p>
+
+<button onclick="resumeGame()">CONTINUE</button>
+
+</div>
+
+
+<div id="gameOverScreen" class="screen hidden">
+
+<h1 class="gameOverTitle">GAME OVER!</h1>
+
+<div class="gameOverButtons">
+
+<button onclick="restartGame()">RESTART</button>
+<button onclick="showCitations()">SOURCES</button>
+
+</div>
+
+</div>
+
+
+<div id="citationsScreen" class="screen hidden">
+
+<h2 class="sectionTitle">SOURCES</h2>
+
+<div class="textBox">
+
+<p>Cleveland Clinic – Sarcoma Overview</p>
+<p>Smashing Sarcoma – Bone Sarcomas</p>
+<p>Smashing Sarcoma – Diagnosis & Treatment</p>
+
+</div>
+
+<div class="buttonRow">
+
+<button onclick="goHome()">RETURN HOME</button>
+
+</div>
+
+</div>
+
+
+<script src="FINAL JAVA SCRIPT.js"></script>
+
+</body>
+</html>
